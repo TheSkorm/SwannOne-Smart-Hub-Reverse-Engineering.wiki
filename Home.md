@@ -1,0 +1,70 @@
+Welcome to the SwannOne-Smart-Hub-Reverse-Engineering wiki!
+==
+
+Internal PCB shows Swann InTouch HUB REV C-0
+Purchased at OfficeWorks
+AM3352BZCZ60 TI AM335x chip
+128M NAND
+ZigBee chip CC2538NF23
+Username root, password tbKdyTU4E5hZc in my version of firmware
+Talks via XMPP using client certificates.
+No open ports it seems.
+
+Access
+--
+Serial on J9. Top pin is GND, Bottom pin is VCC and two in the middle are RX/TX. Baud rate is 115200 8N1
+
+Dumping NAND
+--
+Can send new SPL uBoot images via xModem 1K 
+Compile ti-sdk-am335x-evm-08.00.00.00/board-support/u-boot-2014.07-g7e537bf with much code comment out to disable the EEPROM lookup.  Modify `./drivers/mtd/nand/am335x_spl_bch.c` to dump NAND over serial.
+
+```
+int nand_spl_load_image(uint32_t offs, unsigned int size, void *dst)
+{
+        unsigned int block, lastblock;
+        unsigned int page;
+
+        /*
+         * offs has to be aligned to a page address!
+         */
+        
+        //block = offs / CONFIG_SYS_NAND_BLOCK_SIZE;
+        //lastblock = (offs + size - 1) / CONFIG_SYS_NAND_BLOCK_SIZE;
+        block = 0;
+        lastblock = 33554432*32 / CONFIG_SYS_NAND_BLOCK_SIZE;
+        page = (offs % CONFIG_SYS_NAND_BLOCK_SIZE) / CONFIG_SYS_NAND_PAGE_SIZE;
+
+        char output[CONFIG_SYS_NAND_PAGE_SIZE*16+1];
+        size_t out_len = CONFIG_SYS_NAND_PAGE_SIZE+1;
+        while (block <= lastblock) {
+                if (!nand_is_bad_block(block)) {
+                        /*
+                         * Skip bad blocks
+                         */
+                        while (page < CONFIG_SYS_NAND_PAGE_COUNT) {
+                                nand_read_page(block, page, dst);
+                                int ohno;
+                                for (ohno=0; ohno < CONFIG_SYS_NAND_PAGE_SIZE; ohno++){
+                                        char test[2];
+                                        test[0] = *((char*)dst+ohno);
+                                        test[1] = '\0';
+                                        puts(test);
+                                }
+                                // dst += CONFIG_SYS_NAND_PAGE_SIZE;
+                                page++;
+                                puts("\n");
+                        }
+
+                        page = 0;
+                } else {
+                        lastblock++;
+                }
+
+                block++;
+        }
+
+        return 0;
+}
+```
+
