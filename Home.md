@@ -74,6 +74,7 @@ Firmware gets upgraded from https://apa01.upgrade.swann.intamac.com/upgrade/firm
 
 Ports
 --
+```
 /usr/bin # netstat
 Active Internet connections (w/o servers)
 Proto Recv-Q Send-Q Local Address           Foreign Address         State
@@ -88,4 +89,4 @@ Proto RefCnt Flags       Type       State         I-Node Path
 unix  4      [ ]         DGRAM                      6170 /var/run/wpa_supplicant/wlan0
 unix  2      [ ]         DGRAM                      6373 /tmp/wpa_ctrl_897-1
 unix  2      [ ]         DGRAM                      6375 /tmp/wpa_ctrl_897-2
-
+```
