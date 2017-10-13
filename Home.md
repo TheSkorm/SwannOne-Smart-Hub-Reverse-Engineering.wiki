@@ -6,7 +6,7 @@ Welcome to the SwannOne-Smart-Hub-Reverse-Engineering wiki!
 * AM3352BZCZ60 TI AM335x chip
 * 128M NAND
 * ZigBee chip CC2538NF23
-* Username root, password tbKdyTU4E5hZc in my version of firmware
+* Username root, password has is tbKdyTU4E5hZc which is DES for sjcwoz3r in my version of firmware
 * Talks via XMPP using client certificates.
 * No open ports it seems.
 
