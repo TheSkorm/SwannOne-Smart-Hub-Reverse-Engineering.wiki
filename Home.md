@@ -68,3 +68,6 @@ int nand_spl_load_image(uint32_t offs, unsigned int size, void *dst)
 }
 ```
 
+Firmware
+--
+Firmware gets upgraded from https://apa01.upgrade.swann.intamac.com/upgrade/firmware/op-1.63_swann_one_intamac_swann.fw
