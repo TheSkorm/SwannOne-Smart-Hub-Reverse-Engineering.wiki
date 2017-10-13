@@ -1,14 +1,14 @@
 Welcome to the SwannOne-Smart-Hub-Reverse-Engineering wiki!
 ==
 
-Internal PCB shows Swann InTouch HUB REV C-0
-Purchased at OfficeWorks
-AM3352BZCZ60 TI AM335x chip
-128M NAND
-ZigBee chip CC2538NF23
-Username root, password tbKdyTU4E5hZc in my version of firmware
-Talks via XMPP using client certificates.
-No open ports it seems.
+* Internal PCB shows Swann InTouch HUB REV C-0
+* Purchased at OfficeWorks
+* AM3352BZCZ60 TI AM335x chip
+* 128M NAND
+* ZigBee chip CC2538NF23
+* Username root, password tbKdyTU4E5hZc in my version of firmware
+* Talks via XMPP using client certificates.
+* No open ports it seems.
 
 Access
 --
