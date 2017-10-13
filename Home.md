@@ -71,3 +71,21 @@ int nand_spl_load_image(uint32_t offs, unsigned int size, void *dst)
 Firmware
 --
 Firmware gets upgraded from https://apa01.upgrade.swann.intamac.com/upgrade/firmware/op-1.63_swann_one_intamac_swann.fw
+
+Ports
+--
+/usr/bin # netstat
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State
+tcp        0      0 172.16.0.17:37669       ec2-34-228-123-189.compute-1.amazonaws.com:5222 ESTABLISHED
+tcp      283      0 172.16.0.17:37658       ec2-34-228-123-189.compute-1.amazonaws.com:5222 CLOSE_WAIT
+tcp        0      0 172.16.0.17:42773       ghs-vip-any-c101.ghs-ssl.googlehosted.com:443 ESTABLISHED
+netstat: /proc/net/tcp6: No such file or directory
+netstat: /proc/net/udp6: No such file or directory
+netstat: /proc/net/raw6: No such file or directory
+Active UNIX domain sockets (w/o servers)
+Proto RefCnt Flags       Type       State         I-Node Path
+unix  4      [ ]         DGRAM                      6170 /var/run/wpa_supplicant/wlan0
+unix  2      [ ]         DGRAM                      6373 /tmp/wpa_ctrl_897-1
+unix  2      [ ]         DGRAM                      6375 /tmp/wpa_ctrl_897-2
+
