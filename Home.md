@@ -90,3 +90,8 @@ unix  4      [ ]         DGRAM                      6170 /var/run/wpa_supplicant
 unix  2      [ ]         DGRAM                      6373 /tmp/wpa_ctrl_897-1
 unix  2      [ ]         DGRAM                      6375 /tmp/wpa_ctrl_897-2
 ```
+
+
+Dumping the private key
+--
+Use this -> https://github.com/gaowanlong/snippets/blob/master/read_mem/read_mem.c against comms_handler process. netcat results. Need to do it for everything in /proc/processid/maps
