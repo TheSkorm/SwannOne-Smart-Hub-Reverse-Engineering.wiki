@@ -1,6 +1,7 @@
 Welcome to the SwannOne-Smart-Hub-Reverse-Engineering wiki!
 ==
 
+* Access to PCB by removing the 6 screws hidden under the padded bottom plate. Just punch through with a screw driver
 * Internal PCB shows Swann InTouch HUB REV C-0
 * Purchased at OfficeWorks
 * AM3352BZCZ60 TI AM335x chip
