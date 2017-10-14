@@ -2,7 +2,7 @@
 - port mirror and wireshark comms
 - MITM the XMPP communication (needs client PEM and cert)
 - interrupting the boot process to get into u-boot menu (I think this doesn't have uboot) using break key
-  - I also wired up a relay to my FTDI DTR signal to a relay to power the cycle and then scripted pressing keys and checking if the boot loader was interrupted by looking for the `Linux version` header
+  - I also wired up a relay to my FTDI DTR signal to a relay to power the cycle and then [scripted](https://gist.github.com/TheSkorm/8f3c315b7faa1db5d033df12df07763a) pressing keys and checking if the boot loader was interrupted by looking for the `Linux version` header
 - trying to compile u-boot to boot off NAND - I was kind of just trying to guess the offsets at this stage
 - trying to load new image via ymodem after SPL load
 - trying to get SPL to boot off usb (lacking documentation)
