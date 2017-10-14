@@ -95,3 +95,15 @@ unix  2      [ ]         DGRAM                      6375 /tmp/wpa_ctrl_897-2
 Dumping the private key
 --
 Use this -> https://github.com/gaowanlong/snippets/blob/master/read_mem/read_mem.c against comms_handler process. netcat results. Need to do it for everything in /proc/processid/maps
+
+Hacking
+--
+NFS is enabled in the kernel, so for quick hacking you can mount the beaglebone black on the device
+
+```
+mount -o nolock 172.16.0.20:/abrams/swann/mount /file 
+mount -t proc /proc /file/proc
+mount --rbind /dev /file/dev
+mount --rbind /sys /file/sys
+chroot file
+```
