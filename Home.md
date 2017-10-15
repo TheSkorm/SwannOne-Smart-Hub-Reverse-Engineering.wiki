@@ -108,3 +108,11 @@ mount --rbind /dev /file/dev
 mount --rbind /sys /file/sys
 chroot file
 ```
+
+Talking back to server
+--
+Couldn't get an XMPP client to play nice but you can take the data from the XMPP log and just paste it to `openssl s_client`
+
+```openssl s_client -connect 001.sct.swann.intamac.com:5222 -key private.key -CAfile anotherchain.pem -cert 1.pem -servername xmpp-cls-01.ami01.intamac.com```
+
+The chain and private key can be extracted from the memory of comms_handler.
