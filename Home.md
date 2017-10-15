@@ -116,3 +116,11 @@ Couldn't get an XMPP client to play nice but you can take the data from the XMPP
 ```openssl s_client -connect 001.sct.swann.intamac.com:5222 -key private.key -CAfile anotherchain.pem -cert 1.pem -servername xmpp-cls-01.ami01.intamac.com```
 
 The chain and private key can be extracted from the memory of comms_handler.
+
+ZigBee
+--
+unzip this inside chroot bbb firmware https://github.com/kynesim/MTConsole
+```
+pip3 install pyserial
+python3 MTConsole.py -s /dev/ttyO5
+```
