@@ -11,6 +11,7 @@
 - magic sysreq
 - trying the password from /etc/passwd directly - it's actually DES crypt'd 
 - connecting the serial to a terminal server on port 23 and leaving it on the internet and wait for someone else to hack it
+- asking for GPL sources
 
 Once I had root things that failed
 --
