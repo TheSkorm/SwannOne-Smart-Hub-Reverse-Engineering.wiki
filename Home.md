@@ -13,6 +13,7 @@ Welcome to the SwannOne-Smart-Hub-Reverse-Engineering wiki!
 
 Access
 --
+Six screw holes under the foam. Foam is hard to remove so just stab through the foam with the screw driver.
 Serial on J9. Top pin is GND, Bottom pin is VCC and two in the middle are RX/TX. Baud rate is 115200 8N1
 
 Dumping NAND
